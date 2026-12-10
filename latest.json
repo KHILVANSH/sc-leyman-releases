@@ -1,12 +1,12 @@
-﻿{
+{
     "version":  "1.0.3",
     "buildNumber":  4,
     "tag":  "v1.0.3",
     "title":  "Reliable Live Updates, Per-Release Patch Notes \u0026 Auth Polish",
-    "publishedAt":  "2026-12-10T17:53:33Z",
+    "publishedAt":  "2026-12-10T17:58:28Z",
     "minRequiredVersion":  "1.0.0",
     "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.3/sc-leyman-v1.0.3.apk",
-    "sha256":  "2a95b43bd1c5bed038cc74aa35b691eccc014c953e4056f7aebbb8fd4afa0aa7",
+    "sha256":  "2816aad8af716a0461adf57243d35c709c909a4561e68bb08120eefc2a00ad48",
     "releaseNotes":  "• Switch update checks to rate-limit-free GitHub CDN manifest (latest.json) with cache-busting so new versions appear immediately.\n• Surface explicit network-check status instead of false \u0027Up to date\u0027 messages when offline or blocked.\n• Render real per-version patch notes dynamically in What\u0027s New and update prompts.\n• Prevent auth prechecks from signing out users on projects without deployed Cloud Functions and surface Firebase linking status cleanly.",
     "changes":  [
                     "Switch update checks to rate-limit-free GitHub CDN manifest (latest.json) with cache-busting so new versions appear immediately.",

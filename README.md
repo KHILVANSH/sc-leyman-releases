@@ -1,10 +1,10 @@
-﻿# SC-Leyman Mobile Releases
+# SC-Leyman Mobile Releases
 
 Public binaries-only release channel for **SC-Leyman** (*Student Coursework, Leyman*). Source code remains private in `KHILVANSH/sc-leyman`.
 
 ## Latest Release: v1.0.3 — Reliable Live Updates, Per-Release Patch Notes & Auth Polish
 - **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.3/sc-leyman-v1.0.3.apk
-- **SHA-256:** `2a95b43bd1c5bed038cc74aa35b691eccc014c953e4056f7aebbb8fd4afa0aa7`
+- **SHA-256:** `2816aad8af716a0461adf57243d35c709c909a4561e68bb08120eefc2a00ad48`
 
 ## Patch History
 
@@ -28,4 +28,3 @@ Public binaries-only release channel for **SC-Leyman** (*Student Coursework, Ley
 - Instant zero-login classroom entry using 40-bit Crockford Base32 LEYM-XXXX-XXXX keys and deep links.
 - PDF reader with page thumbnails, jump-to-page, night mode, resume-reading, bookmarks, and offline cache budgets.
 - Threaded comments, announcement board, deadline calendar with .ics export, and aggregate owner analytics.
-
