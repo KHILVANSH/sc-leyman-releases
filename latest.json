@@ -1,0 +1,72 @@
+﻿{
+    "version":  "1.0.3",
+    "buildNumber":  4,
+    "tag":  "v1.0.3",
+    "title":  "Reliable Live Updates, Per-Release Patch Notes \u0026 Auth Polish",
+    "publishedAt":  "2026-12-10T17:50:43Z",
+    "minRequiredVersion":  "1.0.0",
+    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.3/sc-leyman-v1.0.3.apk",
+    "sha256":  "7cc88569561033f31506acf0f806dbcd813f07d2ea5844eda4f913cffe2c19cf",
+    "releaseNotes":  "• Switch update checks to rate-limit-free GitHub CDN manifest (latest.json) with cache-busting so new versions appear immediately.\n• Surface explicit network-check status instead of false \u0027Up to date\u0027 messages when offline or blocked.\n• Render real per-version patch notes dynamically in What\u0027s New and update prompts.\n• Prevent auth prechecks from signing out users on projects without deployed Cloud Functions and surface Firebase linking status cleanly.",
+    "changes":  [
+                    "Switch update checks to rate-limit-free GitHub CDN manifest (latest.json) with cache-busting so new versions appear immediately.",
+                    "Surface explicit network-check status instead of false \u0027Up to date\u0027 messages when offline or blocked.",
+                    "Render real per-version patch notes dynamically in What\u0027s New and update prompts.",
+                    "Prevent auth prechecks from signing out users on projects without deployed Cloud Functions and surface Firebase linking status cleanly."
+                ],
+    "history":  [
+                    {
+                        "version":  "1.0.3",
+                        "buildNumber":  4,
+                        "tag":  "v1.0.3",
+                        "title":  "Reliable Live Updates, Per-Release Patch Notes \u0026 Auth Polish",
+                        "publishedAt":  "2026-12-10T18:00:00Z",
+                        "minRequiredVersion":  "1.0.0",
+                        "changes":  [
+                                        "Switch update checks to rate-limit-free GitHub CDN manifest (latest.json) with cache-busting so new versions appear immediately.",
+                                        "Surface explicit network-check status instead of false \u0027Up to date\u0027 messages when offline or blocked.",
+                                        "Render real per-version patch notes dynamically in What\u0027s New and update prompts.",
+                                        "Prevent auth prechecks from signing out users on projects without deployed Cloud Functions and surface Firebase linking status cleanly."
+                                    ]
+                    },
+                    {
+                        "version":  "1.0.2",
+                        "buildNumber":  3,
+                        "tag":  "v1.0.2",
+                        "title":  "Automatic Launch \u0026 Settings Update Banner",
+                        "publishedAt":  "2026-12-10T17:37:00Z",
+                        "minRequiredVersion":  "1.0.0",
+                        "changes":  [
+                                        "Added automatic app-launch update banner card on Key Entry screen with one-tap APK download.",
+                                        "Wired shared appUpdateProvider state into Settings so installed vs latest versions stay in sync."
+                                    ]
+                    },
+                    {
+                        "version":  "1.0.1",
+                        "buildNumber":  2,
+                        "tag":  "v1.0.1",
+                        "title":  "QR Scanner Repair, Auth Messaging \u0026 Bespoke Launcher Icon",
+                        "publishedAt":  "2026-12-10T17:23:00Z",
+                        "minRequiredVersion":  "1.0.0",
+                        "changes":  [
+                                        "Added R8 ProGuard keep rules for CameraX, ML Kit BarcodeRegistrar, and mobile_scanner in release APKs.",
+                                        "Replaced QR modal with _QrScannerSheet supporting torch toggle, camera switch, retry, and gallery QR image analysis.",
+                                        "Added google-services Gradle wiring, release emulator isolation, and readable Play Services / Firebase error mapping.",
+                                        "Replaced default Flutter launcher icons with transparent Ink \u0026 Citrus architectural monogram."
+                                    ]
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "buildNumber":  1,
+                        "tag":  "v1.0.0",
+                        "title":  "Initial SC-Leyman Production Release",
+                        "publishedAt":  "2026-12-10T16:32:00Z",
+                        "minRequiredVersion":  "1.0.0",
+                        "changes":  [
+                                        "Instant zero-login classroom entry using 40-bit Crockford Base32 LEYM-XXXX-XXXX keys and deep links.",
+                                        "PDF reader with page thumbnails, jump-to-page, night mode, resume-reading, bookmarks, and offline cache budgets.",
+                                        "Threaded comments, announcement board, deadline calendar with .ics export, and aggregate owner analytics."
+                                    ]
+                    }
+                ]
+}
