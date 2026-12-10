@@ -1,20 +1,32 @@
 {
-    "version":  "1.0.3",
-    "buildNumber":  4,
-    "tag":  "v1.0.3",
-    "title":  "Reliable Live Updates, Per-Release Patch Notes \u0026 Auth Polish",
-    "publishedAt":  "2026-12-10T17:58:28Z",
+    "version":  "1.0.4",
+    "buildNumber":  5,
+    "tag":  "v1.0.4",
+    "title":  "Live Firebase Project (sc-leyman) \u0026 Google Sign-In",
+    "publishedAt":  "2026-12-10T18:16:52Z",
     "minRequiredVersion":  "1.0.0",
-    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.3/sc-leyman-v1.0.3.apk",
-    "sha256":  "2816aad8af716a0461adf57243d35c709c909a4561e68bb08120eefc2a00ad48",
-    "releaseNotes":  "• Switch update checks to rate-limit-free GitHub CDN manifest (latest.json) with cache-busting so new versions appear immediately.\n• Surface explicit network-check status instead of false \u0027Up to date\u0027 messages when offline or blocked.\n• Render real per-version patch notes dynamically in What\u0027s New and update prompts.\n• Prevent auth prechecks from signing out users on projects without deployed Cloud Functions and surface Firebase linking status cleanly.",
+    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.4/sc-leyman-v1.0.4.apk",
+    "sha256":  "df4731f25e1c6732b6ad053bce87434f6660551b57e4ae8cd5ff14b1930a66fe",
+    "releaseNotes":  "• Bundled live google-services.json for Firebase project sc-leyman with release SHA-1/SHA-256 and Web OAuth client.\n• Hardened FirebaseBootstrap so optional App Check or Remote Config checks never block app initialization.\n• Enabled graceful Firebase Auth fallback when Cloud Functions v2 endpoints are not yet deployed on Spark tier.",
     "changes":  [
-                    "Switch update checks to rate-limit-free GitHub CDN manifest (latest.json) with cache-busting so new versions appear immediately.",
-                    "Surface explicit network-check status instead of false \u0027Up to date\u0027 messages when offline or blocked.",
-                    "Render real per-version patch notes dynamically in What\u0027s New and update prompts.",
-                    "Prevent auth prechecks from signing out users on projects without deployed Cloud Functions and surface Firebase linking status cleanly."
+                    "Bundled live google-services.json for Firebase project sc-leyman with release SHA-1/SHA-256 and Web OAuth client.",
+                    "Hardened FirebaseBootstrap so optional App Check or Remote Config checks never block app initialization.",
+                    "Enabled graceful Firebase Auth fallback when Cloud Functions v2 endpoints are not yet deployed on Spark tier."
                 ],
     "history":  [
+                    {
+                        "version":  "1.0.4",
+                        "buildNumber":  5,
+                        "tag":  "v1.0.4",
+                        "title":  "Live Firebase Project (sc-leyman) \u0026 Google Sign-In",
+                        "publishedAt":  "2026-12-10T18:20:00Z",
+                        "minRequiredVersion":  "1.0.0",
+                        "changes":  [
+                                        "Bundled live google-services.json for Firebase project sc-leyman with release SHA-1/SHA-256 and Web OAuth client.",
+                                        "Hardened FirebaseBootstrap so optional App Check or Remote Config checks never block app initialization.",
+                                        "Enabled graceful Firebase Auth fallback when Cloud Functions v2 endpoints are not yet deployed on Spark tier."
+                                    ]
+                    },
                     {
                         "version":  "1.0.3",
                         "buildNumber":  4,

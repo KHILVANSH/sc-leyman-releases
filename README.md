@@ -2,11 +2,16 @@
 
 Public binaries-only release channel for **SC-Leyman** (*Student Coursework, Leyman*). Source code remains private in `KHILVANSH/sc-leyman`.
 
-## Latest Release: v1.0.3 — Reliable Live Updates, Per-Release Patch Notes & Auth Polish
-- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.3/sc-leyman-v1.0.3.apk
-- **SHA-256:** `2816aad8af716a0461adf57243d35c709c909a4561e68bb08120eefc2a00ad48`
+## Latest Release: v1.0.4 — Live Firebase Project (sc-leyman) & Google Sign-In
+- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.4/sc-leyman-v1.0.4.apk
+- **SHA-256:** `df4731f25e1c6732b6ad053bce87434f6660551b57e4ae8cd5ff14b1930a66fe`
 
 ## Patch History
+
+### v1.0.4 — Live Firebase Project (sc-leyman) & Google Sign-In
+- Bundled live google-services.json for Firebase project sc-leyman with release SHA-1/SHA-256 and Web OAuth client.
+- Hardened FirebaseBootstrap so optional App Check or Remote Config checks never block app initialization.
+- Enabled graceful Firebase Auth fallback when Cloud Functions v2 endpoints are not yet deployed on Spark tier.
 
 ### v1.0.3 — Reliable Live Updates, Per-Release Patch Notes & Auth Polish
 - Switch update checks to rate-limit-free GitHub CDN manifest (latest.json) with cache-busting so new versions appear immediately.
