@@ -4,7 +4,7 @@ Public binaries-only release channel for **SC-Leyman** (*Student Coursework, Ley
 
 ## Latest Release: v1.0.3 — Reliable Live Updates, Per-Release Patch Notes & Auth Polish
 - **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.3/sc-leyman-v1.0.3.apk
-- **SHA-256:** `7cc88569561033f31506acf0f806dbcd813f07d2ea5844eda4f913cffe2c19cf`
+- **SHA-256:** `2a95b43bd1c5bed038cc74aa35b691eccc014c953e4056f7aebbb8fd4afa0aa7`
 
 ## Patch History
 
