@@ -1,20 +1,32 @@
 {
-    "version":  "1.0.7",
-    "buildNumber":  8,
-    "tag":  "v1.0.7",
-    "title":  "In-App Release Installer, Custom Update Icon \u0026 Edge-to-Edge Web PWA",
-    "publishedAt":  "2026-12-11T13:10:23Z",
+    "version":  "1.0.8",
+    "buildNumber":  9,
+    "tag":  "v1.0.8",
+    "title":  "Bulletproof Firebase Native Linking \u0026 Sign-In Recovery",
+    "publishedAt":  "2026-12-11T13:32:26Z",
     "minRequiredVersion":  "1.0.0",
-    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.7/sc-leyman-v1.0.7.apk",
-    "sha256":  "88797df83d09f53bda3a529d74ac9ae9b37a0b0e8493ba276d322bd25eb287fd",
-    "releaseNotes":  "• Download, SHA-256 verify, and install APK updates completely inside SC-Leyman without browser redirects.\n• Automatically delete cached APK installers on launch, cancel, or declined installs so zero update space lingers.\n• Added bespoke Ink \u0026 Citrus notification icon that opens the in-app installer directly on tap.\n• Removed native iOS target \u0026 AAB bundles in favor of the Android APK + full-bleed flush Web PWA.",
+    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.8/sc-leyman-v1.0.8.apk",
+    "sha256":  "a5da2cfc3bd8bee2ef7c1052051057fc92b562214f6189bc7ef5af60a2cbe199",
+    "releaseNotes":  "• Added Android string-resource fallback for Firebase initialization so release builds always bind to google-services.json even when auto-init is delayed.\n• Preserved FlutterFire Pigeon/core/auth classes and R$string symbols across R8 release minification.\n• Added automatic Firebase initialization retry and explicit backend diagnostics when signing in.",
     "changes":  [
-                    "Download, SHA-256 verify, and install APK updates completely inside SC-Leyman without browser redirects.",
-                    "Automatically delete cached APK installers on launch, cancel, or declined installs so zero update space lingers.",
-                    "Added bespoke Ink \u0026 Citrus notification icon that opens the in-app installer directly on tap.",
-                    "Removed native iOS target \u0026 AAB bundles in favor of the Android APK + full-bleed flush Web PWA."
+                    "Added Android string-resource fallback for Firebase initialization so release builds always bind to google-services.json even when auto-init is delayed.",
+                    "Preserved FlutterFire Pigeon/core/auth classes and R$string symbols across R8 release minification.",
+                    "Added automatic Firebase initialization retry and explicit backend diagnostics when signing in."
                 ],
     "history":  [
+                    {
+                        "version":  "1.0.8",
+                        "buildNumber":  9,
+                        "tag":  "v1.0.8",
+                        "title":  "Bulletproof Firebase Native Linking \u0026 Sign-In Recovery",
+                        "publishedAt":  "2026-12-11T14:00:00Z",
+                        "minRequiredVersion":  "1.0.0",
+                        "changes":  [
+                                        "Added Android string-resource fallback for Firebase initialization so release builds always bind to google-services.json even when auto-init is delayed.",
+                                        "Preserved FlutterFire Pigeon/core/auth classes and R$string symbols across R8 release minification.",
+                                        "Added automatic Firebase initialization retry and explicit backend diagnostics when signing in."
+                                    ]
+                    },
                     {
                         "version":  "1.0.7",
                         "buildNumber":  8,

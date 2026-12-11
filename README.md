@@ -2,11 +2,16 @@
 
 Public binaries-only release channel for **SC-Leyman** (*Student Coursework, Leyman*). Source code remains private in `KHILVANSH/sc-leyman`.
 
-## Latest Release: v1.0.7 — In-App Release Installer, Custom Update Icon & Edge-to-Edge Web PWA
-- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.7/sc-leyman-v1.0.7.apk
-- **SHA-256:** `88797df83d09f53bda3a529d74ac9ae9b37a0b0e8493ba276d322bd25eb287fd`
+## Latest Release: v1.0.8 — Bulletproof Firebase Native Linking & Sign-In Recovery
+- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.8/sc-leyman-v1.0.8.apk
+- **SHA-256:** `a5da2cfc3bd8bee2ef7c1052051057fc92b562214f6189bc7ef5af60a2cbe199`
 
 ## Patch History
+
+### v1.0.8 — Bulletproof Firebase Native Linking & Sign-In Recovery
+- Added Android string-resource fallback for Firebase initialization so release builds always bind to google-services.json even when auto-init is delayed.
+- Preserved FlutterFire Pigeon/core/auth classes and R$string symbols across R8 release minification.
+- Added automatic Firebase initialization retry and explicit backend diagnostics when signing in.
 
 ### v1.0.7 — In-App Release Installer, Custom Update Icon & Edge-to-Edge Web PWA
 - Download, SHA-256 verify, and install APK updates completely inside SC-Leyman without browser redirects.
