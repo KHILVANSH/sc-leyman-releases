@@ -2,11 +2,17 @@
 
 Public binaries-only release channel for **SC-Leyman** (*Student Coursework, Leyman*). Source code remains private in `KHILVANSH/sc-leyman`.
 
-## Latest Release: v1.0.6 — Super Admin Governance & Open Room Requests
-- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.6/sc-leyman-v1.0.6.apk
-- **SHA-256:** `f8452a77155b5cb2406f5108b3bd449f0cc765aec28ecf7f0a9e5b00d1b00fe1`
+## Latest Release: v1.0.7 — In-App Release Installer, Custom Update Icon & Edge-to-Edge Web PWA
+- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.7/sc-leyman-v1.0.7.apk
+- **SHA-256:** `88797df83d09f53bda3a529d74ac9ae9b37a0b0e8493ba276d322bd25eb287fd`
 
 ## Patch History
+
+### v1.0.7 — In-App Release Installer, Custom Update Icon & Edge-to-Edge Web PWA
+- Download, SHA-256 verify, and install APK updates completely inside SC-Leyman without browser redirects.
+- Automatically delete cached APK installers on launch, cancel, or declined installs so zero update space lingers.
+- Added bespoke Ink & Citrus notification icon that opens the in-app installer directly on tap.
+- Removed native iOS target & AAB bundles in favor of the Android APK + full-bleed flush Web PWA.
 
 ### v1.0.6 — Super Admin Governance & Open Room Requests
 - Recognize root Super Admin (khilvanshsharma@gmail.com), delegated Admins, and direct Class Owner grants across mobile and web.

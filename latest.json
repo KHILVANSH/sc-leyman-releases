@@ -1,18 +1,34 @@
 {
-    "version":  "1.0.6",
-    "buildNumber":  7,
-    "tag":  "v1.0.6",
-    "title":  "Super Admin Governance \u0026 Open Room Requests",
-    "publishedAt":  "2026-12-11T12:44:18Z",
+    "version":  "1.0.7",
+    "buildNumber":  8,
+    "tag":  "v1.0.7",
+    "title":  "In-App Release Installer, Custom Update Icon \u0026 Edge-to-Edge Web PWA",
+    "publishedAt":  "2026-12-11T13:10:23Z",
     "minRequiredVersion":  "1.0.0",
-    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.6/sc-leyman-v1.0.6.apk",
-    "sha256":  "f8452a77155b5cb2406f5108b3bd449f0cc765aec28ecf7f0a9e5b00d1b00fe1",
-    "releaseNotes":  "• Recognize root Super Admin (khilvanshsharma@gmail.com), delegated Admins, and direct Class Owner grants across mobile and web.\n• Allow any signed-in Google or email account to submit classroom creation requests directly without college-domain locks or internal Function errors.",
+    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.7/sc-leyman-v1.0.7.apk",
+    "sha256":  "88797df83d09f53bda3a529d74ac9ae9b37a0b0e8493ba276d322bd25eb287fd",
+    "releaseNotes":  "• Download, SHA-256 verify, and install APK updates completely inside SC-Leyman without browser redirects.\n• Automatically delete cached APK installers on launch, cancel, or declined installs so zero update space lingers.\n• Added bespoke Ink \u0026 Citrus notification icon that opens the in-app installer directly on tap.\n• Removed native iOS target \u0026 AAB bundles in favor of the Android APK + full-bleed flush Web PWA.",
     "changes":  [
-                    "Recognize root Super Admin (khilvanshsharma@gmail.com), delegated Admins, and direct Class Owner grants across mobile and web.",
-                    "Allow any signed-in Google or email account to submit classroom creation requests directly without college-domain locks or internal Function errors."
+                    "Download, SHA-256 verify, and install APK updates completely inside SC-Leyman without browser redirects.",
+                    "Automatically delete cached APK installers on launch, cancel, or declined installs so zero update space lingers.",
+                    "Added bespoke Ink \u0026 Citrus notification icon that opens the in-app installer directly on tap.",
+                    "Removed native iOS target \u0026 AAB bundles in favor of the Android APK + full-bleed flush Web PWA."
                 ],
     "history":  [
+                    {
+                        "version":  "1.0.7",
+                        "buildNumber":  8,
+                        "tag":  "v1.0.7",
+                        "title":  "In-App Release Installer, Custom Update Icon \u0026 Edge-to-Edge Web PWA",
+                        "publishedAt":  "2026-12-11T13:15:00Z",
+                        "minRequiredVersion":  "1.0.0",
+                        "changes":  [
+                                        "Download, SHA-256 verify, and install APK updates completely inside SC-Leyman without browser redirects.",
+                                        "Automatically delete cached APK installers on launch, cancel, or declined installs so zero update space lingers.",
+                                        "Added bespoke Ink \u0026 Citrus notification icon that opens the in-app installer directly on tap.",
+                                        "Removed native iOS target \u0026 AAB bundles in favor of the Android APK + full-bleed flush Web PWA."
+                                    ]
+                    },
                     {
                         "version":  "1.0.6",
                         "buildNumber":  7,
