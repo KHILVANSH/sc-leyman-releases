@@ -1,19 +1,34 @@
 {
-    "version":  "1.0.8",
-    "buildNumber":  9,
-    "tag":  "v1.0.8",
-    "title":  "Bulletproof Firebase Native Linking \u0026 Sign-In Recovery",
-    "publishedAt":  "2026-12-11T13:32:26Z",
+    "version":  "1.0.9",
+    "buildNumber":  10,
+    "tag":  "v1.0.9",
+    "title":  "Crashlytics Registrar R8 Fix, Resumable Updater \u0026 Keep Display On",
+    "publishedAt":  "2026-12-11T14:20:52Z",
     "minRequiredVersion":  "1.0.0",
-    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.8/sc-leyman-v1.0.8.apk",
-    "sha256":  "a5da2cfc3bd8bee2ef7c1052051057fc92b562214f6189bc7ef5af60a2cbe199",
-    "releaseNotes":  "• Added Android string-resource fallback for Firebase initialization so release builds always bind to google-services.json even when auto-init is delayed.\n• Preserved FlutterFire Pigeon/core/auth classes and R$string symbols across R8 release minification.\n• Added automatic Firebase initialization retry and explicit backend diagnostics when signing in.",
+    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.9/sc-leyman-v1.0.9.apk",
+    "sha256":  "cb18687afa48ff5ac42875ccf0b83b02b883a1c63cdc0b948a85907039c6156f",
+    "releaseNotes":  "• Preserved all Firebase ComponentRegistrar constructors and Firebase SDK components under R8 release shrinking so Google \u0026 email sign-in connect cleanly.\n• Upgraded the in-app APK updater with HTTP Range resumption across socket drops, 30s chunk timeouts, clean error messages, and automatic APK cleanup.\n• Fixed notification tap deep-link routing (scley://update) to open without Page Not Found flashes.\n• Added Keep Display On toggles in the download sheet and Settings to prevent screen sleep interruptions during updates or study sessions.",
     "changes":  [
-                    "Added Android string-resource fallback for Firebase initialization so release builds always bind to google-services.json even when auto-init is delayed.",
-                    "Preserved FlutterFire Pigeon/core/auth classes and R$string symbols across R8 release minification.",
-                    "Added automatic Firebase initialization retry and explicit backend diagnostics when signing in."
+                    "Preserved all Firebase ComponentRegistrar constructors and Firebase SDK components under R8 release shrinking so Google \u0026 email sign-in connect cleanly.",
+                    "Upgraded the in-app APK updater with HTTP Range resumption across socket drops, 30s chunk timeouts, clean error messages, and automatic APK cleanup.",
+                    "Fixed notification tap deep-link routing (scley://update) to open without Page Not Found flashes.",
+                    "Added Keep Display On toggles in the download sheet and Settings to prevent screen sleep interruptions during updates or study sessions."
                 ],
     "history":  [
+                    {
+                        "version":  "1.0.9",
+                        "buildNumber":  10,
+                        "tag":  "v1.0.9",
+                        "title":  "Crashlytics Registrar R8 Fix, Resumable Updater \u0026 Keep Display On",
+                        "publishedAt":  "2026-12-11T14:20:00Z",
+                        "minRequiredVersion":  "1.0.0",
+                        "changes":  [
+                                        "Preserved all Firebase ComponentRegistrar constructors and Firebase SDK components under R8 release shrinking so Google \u0026 email sign-in connect cleanly.",
+                                        "Upgraded the in-app APK updater with HTTP Range resumption across socket drops, 30s chunk timeouts, clean error messages, and automatic APK cleanup.",
+                                        "Fixed notification tap deep-link routing (scley://update) to open without Page Not Found flashes.",
+                                        "Added Keep Display On toggles in the download sheet and Settings to prevent screen sleep interruptions during updates or study sessions."
+                                    ]
+                    },
                     {
                         "version":  "1.0.8",
                         "buildNumber":  9,

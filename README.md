@@ -2,11 +2,17 @@
 
 Public binaries-only release channel for **SC-Leyman** (*Student Coursework, Leyman*). Source code remains private in `KHILVANSH/sc-leyman`.
 
-## Latest Release: v1.0.8 — Bulletproof Firebase Native Linking & Sign-In Recovery
-- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.8/sc-leyman-v1.0.8.apk
-- **SHA-256:** `a5da2cfc3bd8bee2ef7c1052051057fc92b562214f6189bc7ef5af60a2cbe199`
+## Latest Release: v1.0.9 — Crashlytics Registrar R8 Fix, Resumable Updater & Keep Display On
+- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.9/sc-leyman-v1.0.9.apk
+- **SHA-256:** `cb18687afa48ff5ac42875ccf0b83b02b883a1c63cdc0b948a85907039c6156f`
 
 ## Patch History
+
+### v1.0.9 — Crashlytics Registrar R8 Fix, Resumable Updater & Keep Display On
+- Preserved all Firebase ComponentRegistrar constructors and Firebase SDK components under R8 release shrinking so Google & email sign-in connect cleanly.
+- Upgraded the in-app APK updater with HTTP Range resumption across socket drops, 30s chunk timeouts, clean error messages, and automatic APK cleanup.
+- Fixed notification tap deep-link routing (scley://update) to open without Page Not Found flashes.
+- Added Keep Display On toggles in the download sheet and Settings to prevent screen sleep interruptions during updates or study sessions.
 
 ### v1.0.8 — Bulletproof Firebase Native Linking & Sign-In Recovery
 - Added Android string-resource fallback for Firebase initialization so release builds always bind to google-services.json even when auto-init is delayed.
