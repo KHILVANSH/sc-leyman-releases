@@ -1,19 +1,32 @@
 {
-    "version":  "1.0.4",
-    "buildNumber":  5,
-    "tag":  "v1.0.4",
-    "title":  "Live Firebase Project (sc-leyman) \u0026 Google Sign-In",
-    "publishedAt":  "2026-12-10T18:16:52Z",
+    "version":  "1.0.5",
+    "buildNumber":  6,
+    "tag":  "v1.0.5",
+    "title":  "Google Sign-In Resource Fix, Live 2-Min Update Alerts \u0026 iOS/Desktop PWA",
+    "publishedAt":  "2026-12-11T11:53:28Z",
     "minRequiredVersion":  "1.0.0",
-    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.4/sc-leyman-v1.0.4.apk",
-    "sha256":  "df4731f25e1c6732b6ad053bce87434f6660551b57e4ae8cd5ff14b1930a66fe",
-    "releaseNotes":  "• Bundled live google-services.json for Firebase project sc-leyman with release SHA-1/SHA-256 and Web OAuth client.\n• Hardened FirebaseBootstrap so optional App Check or Remote Config checks never block app initialization.\n• Enabled graceful Firebase Auth fallback when Cloud Functions v2 endpoints are not yet deployed on Spark tier.",
+    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.5/sc-leyman-v1.0.5.apk",
+    "sha256":  "8ce3c79843b6ad588ec1125741d27c04e65174787038bdd4d7b0425c63da7bab",
+    "releaseNotes":  "• Preserved default_web_client_id and Firebase string resources in release APK/AAB shrinker rules and resolved serverClientId natively so Google Sign-In succeeds reliably.\n• Added parallel uncached update checking against Firebase Hosting and GitHub release redirect assets, with 2-minute live polling, resume refresh, and Android status-bar notifications.\n• Upgraded sc-leyman.web.app into an installable iOS, iPadOS, and Desktop PWA with Web QR scanning, inline coursework viewer, saved rooms library, and offline app shell.",
     "changes":  [
-                    "Bundled live google-services.json for Firebase project sc-leyman with release SHA-1/SHA-256 and Web OAuth client.",
-                    "Hardened FirebaseBootstrap so optional App Check or Remote Config checks never block app initialization.",
-                    "Enabled graceful Firebase Auth fallback when Cloud Functions v2 endpoints are not yet deployed on Spark tier."
+                    "Preserved default_web_client_id and Firebase string resources in release APK/AAB shrinker rules and resolved serverClientId natively so Google Sign-In succeeds reliably.",
+                    "Added parallel uncached update checking against Firebase Hosting and GitHub release redirect assets, with 2-minute live polling, resume refresh, and Android status-bar notifications.",
+                    "Upgraded sc-leyman.web.app into an installable iOS, iPadOS, and Desktop PWA with Web QR scanning, inline coursework viewer, saved rooms library, and offline app shell."
                 ],
     "history":  [
+                    {
+                        "version":  "1.0.5",
+                        "buildNumber":  6,
+                        "tag":  "v1.0.5",
+                        "title":  "Google Sign-In Resource Fix, Live 2-Min Update Alerts \u0026 iOS/Desktop PWA",
+                        "publishedAt":  "2026-12-11T12:00:00Z",
+                        "minRequiredVersion":  "1.0.0",
+                        "changes":  [
+                                        "Preserved default_web_client_id and Firebase string resources in release APK/AAB shrinker rules and resolved serverClientId natively so Google Sign-In succeeds reliably.",
+                                        "Added parallel uncached update checking against Firebase Hosting and GitHub release redirect assets, with 2-minute live polling, resume refresh, and Android status-bar notifications.",
+                                        "Upgraded sc-leyman.web.app into an installable iOS, iPadOS, and Desktop PWA with Web QR scanning, inline coursework viewer, saved rooms library, and offline app shell."
+                                    ]
+                    },
                     {
                         "version":  "1.0.4",
                         "buildNumber":  5,

@@ -2,11 +2,16 @@
 
 Public binaries-only release channel for **SC-Leyman** (*Student Coursework, Leyman*). Source code remains private in `KHILVANSH/sc-leyman`.
 
-## Latest Release: v1.0.4 — Live Firebase Project (sc-leyman) & Google Sign-In
-- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.4/sc-leyman-v1.0.4.apk
-- **SHA-256:** `df4731f25e1c6732b6ad053bce87434f6660551b57e4ae8cd5ff14b1930a66fe`
+## Latest Release: v1.0.5 — Google Sign-In Resource Fix, Live 2-Min Update Alerts & iOS/Desktop PWA
+- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.5/sc-leyman-v1.0.5.apk
+- **SHA-256:** `8ce3c79843b6ad588ec1125741d27c04e65174787038bdd4d7b0425c63da7bab`
 
 ## Patch History
+
+### v1.0.5 — Google Sign-In Resource Fix, Live 2-Min Update Alerts & iOS/Desktop PWA
+- Preserved default_web_client_id and Firebase string resources in release APK/AAB shrinker rules and resolved serverClientId natively so Google Sign-In succeeds reliably.
+- Added parallel uncached update checking against Firebase Hosting and GitHub release redirect assets, with 2-minute live polling, resume refresh, and Android status-bar notifications.
+- Upgraded sc-leyman.web.app into an installable iOS, iPadOS, and Desktop PWA with Web QR scanning, inline coursework viewer, saved rooms library, and offline app shell.
 
 ### v1.0.4 — Live Firebase Project (sc-leyman) & Google Sign-In
 - Bundled live google-services.json for Firebase project sc-leyman with release SHA-1/SHA-256 and Web OAuth client.
