@@ -1,20 +1,36 @@
 {
-    "version":  "1.0.12",
-    "buildNumber":  13,
-    "tag":  "v1.0.12",
-    "title":  "Coursework Viewer Fix, Web Join QR, Admin Roster \u0026 Smoother Motion",
-    "publishedAt":  "2026-12-11T16:24:18Z",
+    "version":  "1.0.13",
+    "buildNumber":  14,
+    "tag":  "v1.0.13",
+    "title":  "Dynamic Event Window, Live Metrics, Feedback \u0026 Co-Owner Controls",
+    "publishedAt":  "2026-12-11T17:06:36Z",
     "minRequiredVersion":  "1.0.0",
-    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.12/sc-leyman-v1.0.12.apk",
-    "sha256":  "960f37e494e60605ed9f3f3c39883f345080e79d70a3560db258ee4d26c768d6",
-    "releaseNotes":  "• Fixed permission denied error when opening uploaded images and coursework by scoping materialVersions, comments, and readReceipts Firestore queries with classroomId and guarding owner-only receipt counts.\n• Updated QR codes and shared invite links to https://sc-leyman.web.app/j/{KEY} (plus App Link intent filters) so external QR scans open the live web join page instead of unresolved hosts.\n• Added Classroom Roster inspection (getClassroomRoster) in the Web Admin Console and mobile classroom settings so admins and owners can see enrolled students, emails, and roles.\n• Upgraded Ink \u0026 Citrus page transitions, back-navigation glide, tactile button/card feedback, and staggered list entrances.",
+    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.13/sc-leyman-v1.0.13.apk",
+    "sha256":  "f920bb52a1ea6420f11e4e8f2f77587ab43b225daebbc81a7ef7b442f374c732",
+    "releaseNotes":  "• Added animated filled heart \u0026 citrus-primary saved ribbon feedback with live like counts across Mobile Reader and Web Classroom views.\n• Fixed live classroom metrics (Views, Downloads, Likes, Bookmarks, Comments, and Open Reports) via server-verified recordEngagement and getClassroomAnalytics recalculation.\n• Added direct email Co-Owner \u0026 student invites (addClassroomMemberByEmail), role promotions, and removal in Classroom Settings and the Web Admin Roster.\n• Added classroom Moderation \u0026 Reports feeds plus an Activity \u0026 Notifications inbox bell drawer.\n• Replaced the static top-left SC-Leyman header with an Apple-style expandable Event \u0026 Update Window supporting live countdowns and counters restricted strictly to the Owner and owner-approved Admins.",
     "changes":  [
-                    "Fixed permission denied error when opening uploaded images and coursework by scoping materialVersions, comments, and readReceipts Firestore queries with classroomId and guarding owner-only receipt counts.",
-                    "Updated QR codes and shared invite links to https://sc-leyman.web.app/j/{KEY} (plus App Link intent filters) so external QR scans open the live web join page instead of unresolved hosts.",
-                    "Added Classroom Roster inspection (getClassroomRoster) in the Web Admin Console and mobile classroom settings so admins and owners can see enrolled students, emails, and roles.",
-                    "Upgraded Ink \u0026 Citrus page transitions, back-navigation glide, tactile button/card feedback, and staggered list entrances."
+                    "Added animated filled heart \u0026 citrus-primary saved ribbon feedback with live like counts across Mobile Reader and Web Classroom views.",
+                    "Fixed live classroom metrics (Views, Downloads, Likes, Bookmarks, Comments, and Open Reports) via server-verified recordEngagement and getClassroomAnalytics recalculation.",
+                    "Added direct email Co-Owner \u0026 student invites (addClassroomMemberByEmail), role promotions, and removal in Classroom Settings and the Web Admin Roster.",
+                    "Added classroom Moderation \u0026 Reports feeds plus an Activity \u0026 Notifications inbox bell drawer.",
+                    "Replaced the static top-left SC-Leyman header with an Apple-style expandable Event \u0026 Update Window supporting live countdowns and counters restricted strictly to the Owner and owner-approved Admins."
                 ],
     "history":  [
+                    {
+                        "version":  "1.0.13",
+                        "buildNumber":  14,
+                        "tag":  "v1.0.13",
+                        "title":  "Dynamic Event Window, Live Metrics, Feedback \u0026 Co-Owner Controls",
+                        "publishedAt":  "2026-12-11T22:45:00Z",
+                        "minRequiredVersion":  "1.0.0",
+                        "changes":  [
+                                        "Added animated filled heart \u0026 citrus-primary saved ribbon feedback with live like counts across Mobile Reader and Web Classroom views.",
+                                        "Fixed live classroom metrics (Views, Downloads, Likes, Bookmarks, Comments, and Open Reports) via server-verified recordEngagement and getClassroomAnalytics recalculation.",
+                                        "Added direct email Co-Owner \u0026 student invites (addClassroomMemberByEmail), role promotions, and removal in Classroom Settings and the Web Admin Roster.",
+                                        "Added classroom Moderation \u0026 Reports feeds plus an Activity \u0026 Notifications inbox bell drawer.",
+                                        "Replaced the static top-left SC-Leyman header with an Apple-style expandable Event \u0026 Update Window supporting live countdowns and counters restricted strictly to the Owner and owner-approved Admins."
+                                    ]
+                    },
                     {
                         "version":  "1.0.12",
                         "buildNumber":  13,

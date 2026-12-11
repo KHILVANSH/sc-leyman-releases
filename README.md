@@ -2,11 +2,18 @@
 
 Public binaries-only release channel for **SC-Leyman** (*Student Coursework, Leyman*). Source code remains private in `KHILVANSH/sc-leyman`.
 
-## Latest Release: v1.0.12 — Coursework Viewer Fix, Web Join QR, Admin Roster & Smoother Motion
-- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.12/sc-leyman-v1.0.12.apk
-- **SHA-256:** `960f37e494e60605ed9f3f3c39883f345080e79d70a3560db258ee4d26c768d6`
+## Latest Release: v1.0.13 — Dynamic Event Window, Live Metrics, Feedback & Co-Owner Controls
+- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.13/sc-leyman-v1.0.13.apk
+- **SHA-256:** `f920bb52a1ea6420f11e4e8f2f77587ab43b225daebbc81a7ef7b442f374c732`
 
 ## Patch History
+
+### v1.0.13 — Dynamic Event Window, Live Metrics, Feedback & Co-Owner Controls
+- Added animated filled heart & citrus-primary saved ribbon feedback with live like counts across Mobile Reader and Web Classroom views.
+- Fixed live classroom metrics (Views, Downloads, Likes, Bookmarks, Comments, and Open Reports) via server-verified recordEngagement and getClassroomAnalytics recalculation.
+- Added direct email Co-Owner & student invites (addClassroomMemberByEmail), role promotions, and removal in Classroom Settings and the Web Admin Roster.
+- Added classroom Moderation & Reports feeds plus an Activity & Notifications inbox bell drawer.
+- Replaced the static top-left SC-Leyman header with an Apple-style expandable Event & Update Window supporting live countdowns and counters restricted strictly to the Owner and owner-approved Admins.
 
 ### v1.0.12 — Coursework Viewer Fix, Web Join QR, Admin Roster & Smoother Motion
 - Fixed permission denied error when opening uploaded images and coursework by scoping materialVersions, comments, and readReceipts Firestore queries with classroomId and guarding owner-only receipt counts.
