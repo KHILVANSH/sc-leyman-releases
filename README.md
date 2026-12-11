@@ -2,11 +2,16 @@
 
 Public binaries-only release channel for **SC-Leyman** (*Student Coursework, Leyman*). Source code remains private in `KHILVANSH/sc-leyman`.
 
-## Latest Release: v1.0.10 — Streamlined Classroom Creation & Inside-Room Subjects
-- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.10/sc-leyman-v1.0.10.apk
-- **SHA-256:** `8c3d2298beb87bb15fe713ada9b1cf242124b05730cd359b766eeeb62b5f8bea`
+## Latest Release: v1.0.11 — Cloudflare Worker API Backend & Clean Error Reporting
+- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.11/sc-leyman-v1.0.11.apk
+- **SHA-256:** `048dbc4fa81c6bfc4b0091556470e378073f13cba1fb044554868d3ef628b8f4`
 
 ## Patch History
+
+### v1.0.11 — Cloudflare Worker API Backend & Clean Error Reporting
+- Added Cloudflare Worker API backend (sc-leyman-api) with native R2 file storage and Spark-compatible Firebase Service Account integration so classroom creation, key joins, and uploads work without Blaze billing.
+- Routed mobile and web classroom actions through BackendClient / invokeBackend with automatic fallback when Firebase Functions are available.
+- Replaced raw FirebaseFunctionsException Pigeon stacktraces with concise single-line actionable messages across Create Room, Join Key, Classroom Home, Settings, and Reader screens.
 
 ### v1.0.10 — Streamlined Classroom Creation & Inside-Room Subjects
 - Removed subject and unit fields from classroom creation so creating a room needs only its name and optional description.

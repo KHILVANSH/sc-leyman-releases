@@ -1,19 +1,32 @@
 {
-    "version":  "1.0.10",
-    "buildNumber":  11,
-    "tag":  "v1.0.10",
-    "title":  "Streamlined Classroom Creation \u0026 Inside-Room Subjects",
-    "publishedAt":  "2026-12-11T14:42:17Z",
+    "version":  "1.0.11",
+    "buildNumber":  12,
+    "tag":  "v1.0.11",
+    "title":  "Cloudflare Worker API Backend \u0026 Clean Error Reporting",
+    "publishedAt":  "2026-12-11T15:14:59Z",
     "minRequiredVersion":  "1.0.0",
-    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.10/sc-leyman-v1.0.10.apk",
-    "sha256":  "8c3d2298beb87bb15fe713ada9b1cf242124b05730cd359b766eeeb62b5f8bea",
-    "releaseNotes":  "• Removed subject and unit fields from classroom creation so creating a room needs only its name and optional description.\n• Added in-classroom Subjects management and filtering (mobile \u0026 Web PWA) so owners and students organize and browse multiple subjects and their coursework files inside a classroom.\n• Removed forced Unit 1 defaults during upload and updated search and deadlines to index per-material subjects.",
+    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.11/sc-leyman-v1.0.11.apk",
+    "sha256":  "048dbc4fa81c6bfc4b0091556470e378073f13cba1fb044554868d3ef628b8f4",
+    "releaseNotes":  "• Added Cloudflare Worker API backend (sc-leyman-api) with native R2 file storage and Spark-compatible Firebase Service Account integration so classroom creation, key joins, and uploads work without Blaze billing.\n• Routed mobile and web classroom actions through BackendClient / invokeBackend with automatic fallback when Firebase Functions are available.\n• Replaced raw FirebaseFunctionsException Pigeon stacktraces with concise single-line actionable messages across Create Room, Join Key, Classroom Home, Settings, and Reader screens.",
     "changes":  [
-                    "Removed subject and unit fields from classroom creation so creating a room needs only its name and optional description.",
-                    "Added in-classroom Subjects management and filtering (mobile \u0026 Web PWA) so owners and students organize and browse multiple subjects and their coursework files inside a classroom.",
-                    "Removed forced Unit 1 defaults during upload and updated search and deadlines to index per-material subjects."
+                    "Added Cloudflare Worker API backend (sc-leyman-api) with native R2 file storage and Spark-compatible Firebase Service Account integration so classroom creation, key joins, and uploads work without Blaze billing.",
+                    "Routed mobile and web classroom actions through BackendClient / invokeBackend with automatic fallback when Firebase Functions are available.",
+                    "Replaced raw FirebaseFunctionsException Pigeon stacktraces with concise single-line actionable messages across Create Room, Join Key, Classroom Home, Settings, and Reader screens."
                 ],
     "history":  [
+                    {
+                        "version":  "1.0.11",
+                        "buildNumber":  12,
+                        "tag":  "v1.0.11",
+                        "title":  "Cloudflare Worker API Backend \u0026 Clean Error Reporting",
+                        "publishedAt":  "2026-12-11T15:15:00Z",
+                        "minRequiredVersion":  "1.0.0",
+                        "changes":  [
+                                        "Added Cloudflare Worker API backend (sc-leyman-api) with native R2 file storage and Spark-compatible Firebase Service Account integration so classroom creation, key joins, and uploads work without Blaze billing.",
+                                        "Routed mobile and web classroom actions through BackendClient / invokeBackend with automatic fallback when Firebase Functions are available.",
+                                        "Replaced raw FirebaseFunctionsException Pigeon stacktraces with concise single-line actionable messages across Create Room, Join Key, Classroom Home, Settings, and Reader screens."
+                                    ]
+                    },
                     {
                         "version":  "1.0.10",
                         "buildNumber":  11,
