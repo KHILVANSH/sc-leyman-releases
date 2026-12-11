@@ -2,11 +2,15 @@
 
 Public binaries-only release channel for **SC-Leyman** (*Student Coursework, Leyman*). Source code remains private in `KHILVANSH/sc-leyman`.
 
-## Latest Release: v1.0.5 — Google Sign-In Resource Fix, Live 2-Min Update Alerts & iOS/Desktop PWA
-- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.5/sc-leyman-v1.0.5.apk
-- **SHA-256:** `8ce3c79843b6ad588ec1125741d27c04e65174787038bdd4d7b0425c63da7bab`
+## Latest Release: v1.0.6 — Super Admin Governance & Open Room Requests
+- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.6/sc-leyman-v1.0.6.apk
+- **SHA-256:** `f8452a77155b5cb2406f5108b3bd449f0cc765aec28ecf7f0a9e5b00d1b00fe1`
 
 ## Patch History
+
+### v1.0.6 — Super Admin Governance & Open Room Requests
+- Recognize root Super Admin (khilvanshsharma@gmail.com), delegated Admins, and direct Class Owner grants across mobile and web.
+- Allow any signed-in Google or email account to submit classroom creation requests directly without college-domain locks or internal Function errors.
 
 ### v1.0.5 — Google Sign-In Resource Fix, Live 2-Min Update Alerts & iOS/Desktop PWA
 - Preserved default_web_client_id and Firebase string resources in release APK/AAB shrinker rules and resolved serverClientId natively so Google Sign-In succeeds reliably.

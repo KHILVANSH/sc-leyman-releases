@@ -1,19 +1,30 @@
 {
-    "version":  "1.0.5",
-    "buildNumber":  6,
-    "tag":  "v1.0.5",
-    "title":  "Google Sign-In Resource Fix, Live 2-Min Update Alerts \u0026 iOS/Desktop PWA",
-    "publishedAt":  "2026-12-11T11:53:28Z",
+    "version":  "1.0.6",
+    "buildNumber":  7,
+    "tag":  "v1.0.6",
+    "title":  "Super Admin Governance \u0026 Open Room Requests",
+    "publishedAt":  "2026-12-11T12:44:18Z",
     "minRequiredVersion":  "1.0.0",
-    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.5/sc-leyman-v1.0.5.apk",
-    "sha256":  "8ce3c79843b6ad588ec1125741d27c04e65174787038bdd4d7b0425c63da7bab",
-    "releaseNotes":  "• Preserved default_web_client_id and Firebase string resources in release APK/AAB shrinker rules and resolved serverClientId natively so Google Sign-In succeeds reliably.\n• Added parallel uncached update checking against Firebase Hosting and GitHub release redirect assets, with 2-minute live polling, resume refresh, and Android status-bar notifications.\n• Upgraded sc-leyman.web.app into an installable iOS, iPadOS, and Desktop PWA with Web QR scanning, inline coursework viewer, saved rooms library, and offline app shell.",
+    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.6/sc-leyman-v1.0.6.apk",
+    "sha256":  "f8452a77155b5cb2406f5108b3bd449f0cc765aec28ecf7f0a9e5b00d1b00fe1",
+    "releaseNotes":  "• Recognize root Super Admin (khilvanshsharma@gmail.com), delegated Admins, and direct Class Owner grants across mobile and web.\n• Allow any signed-in Google or email account to submit classroom creation requests directly without college-domain locks or internal Function errors.",
     "changes":  [
-                    "Preserved default_web_client_id and Firebase string resources in release APK/AAB shrinker rules and resolved serverClientId natively so Google Sign-In succeeds reliably.",
-                    "Added parallel uncached update checking against Firebase Hosting and GitHub release redirect assets, with 2-minute live polling, resume refresh, and Android status-bar notifications.",
-                    "Upgraded sc-leyman.web.app into an installable iOS, iPadOS, and Desktop PWA with Web QR scanning, inline coursework viewer, saved rooms library, and offline app shell."
+                    "Recognize root Super Admin (khilvanshsharma@gmail.com), delegated Admins, and direct Class Owner grants across mobile and web.",
+                    "Allow any signed-in Google or email account to submit classroom creation requests directly without college-domain locks or internal Function errors."
                 ],
     "history":  [
+                    {
+                        "version":  "1.0.6",
+                        "buildNumber":  7,
+                        "tag":  "v1.0.6",
+                        "title":  "Super Admin Governance \u0026 Open Room Requests",
+                        "publishedAt":  "2026-12-11T12:40:00Z",
+                        "minRequiredVersion":  "1.0.0",
+                        "changes":  [
+                                        "Recognize root Super Admin (khilvanshsharma@gmail.com), delegated Admins, and direct Class Owner grants across mobile and web.",
+                                        "Allow any signed-in Google or email account to submit classroom creation requests directly without college-domain locks or internal Function errors."
+                                    ]
+                    },
                     {
                         "version":  "1.0.5",
                         "buildNumber":  6,
