@@ -1,19 +1,34 @@
 {
-    "version":  "1.0.11",
-    "buildNumber":  12,
-    "tag":  "v1.0.11",
-    "title":  "Cloudflare Worker API Backend \u0026 Clean Error Reporting",
-    "publishedAt":  "2026-12-11T15:14:59Z",
+    "version":  "1.0.12",
+    "buildNumber":  13,
+    "tag":  "v1.0.12",
+    "title":  "Coursework Viewer Fix, Web Join QR, Admin Roster \u0026 Smoother Motion",
+    "publishedAt":  "2026-12-11T16:24:18Z",
     "minRequiredVersion":  "1.0.0",
-    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.11/sc-leyman-v1.0.11.apk",
-    "sha256":  "048dbc4fa81c6bfc4b0091556470e378073f13cba1fb044554868d3ef628b8f4",
-    "releaseNotes":  "• Added Cloudflare Worker API backend (sc-leyman-api) with native R2 file storage and Spark-compatible Firebase Service Account integration so classroom creation, key joins, and uploads work without Blaze billing.\n• Routed mobile and web classroom actions through BackendClient / invokeBackend with automatic fallback when Firebase Functions are available.\n• Replaced raw FirebaseFunctionsException Pigeon stacktraces with concise single-line actionable messages across Create Room, Join Key, Classroom Home, Settings, and Reader screens.",
+    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.12/sc-leyman-v1.0.12.apk",
+    "sha256":  "960f37e494e60605ed9f3f3c39883f345080e79d70a3560db258ee4d26c768d6",
+    "releaseNotes":  "• Fixed permission denied error when opening uploaded images and coursework by scoping materialVersions, comments, and readReceipts Firestore queries with classroomId and guarding owner-only receipt counts.\n• Updated QR codes and shared invite links to https://sc-leyman.web.app/j/{KEY} (plus App Link intent filters) so external QR scans open the live web join page instead of unresolved hosts.\n• Added Classroom Roster inspection (getClassroomRoster) in the Web Admin Console and mobile classroom settings so admins and owners can see enrolled students, emails, and roles.\n• Upgraded Ink \u0026 Citrus page transitions, back-navigation glide, tactile button/card feedback, and staggered list entrances.",
     "changes":  [
-                    "Added Cloudflare Worker API backend (sc-leyman-api) with native R2 file storage and Spark-compatible Firebase Service Account integration so classroom creation, key joins, and uploads work without Blaze billing.",
-                    "Routed mobile and web classroom actions through BackendClient / invokeBackend with automatic fallback when Firebase Functions are available.",
-                    "Replaced raw FirebaseFunctionsException Pigeon stacktraces with concise single-line actionable messages across Create Room, Join Key, Classroom Home, Settings, and Reader screens."
+                    "Fixed permission denied error when opening uploaded images and coursework by scoping materialVersions, comments, and readReceipts Firestore queries with classroomId and guarding owner-only receipt counts.",
+                    "Updated QR codes and shared invite links to https://sc-leyman.web.app/j/{KEY} (plus App Link intent filters) so external QR scans open the live web join page instead of unresolved hosts.",
+                    "Added Classroom Roster inspection (getClassroomRoster) in the Web Admin Console and mobile classroom settings so admins and owners can see enrolled students, emails, and roles.",
+                    "Upgraded Ink \u0026 Citrus page transitions, back-navigation glide, tactile button/card feedback, and staggered list entrances."
                 ],
     "history":  [
+                    {
+                        "version":  "1.0.12",
+                        "buildNumber":  13,
+                        "tag":  "v1.0.12",
+                        "title":  "Coursework Viewer Fix, Web Join QR, Admin Roster \u0026 Smoother Motion",
+                        "publishedAt":  "2026-12-11T16:20:00Z",
+                        "minRequiredVersion":  "1.0.0",
+                        "changes":  [
+                                        "Fixed permission denied error when opening uploaded images and coursework by scoping materialVersions, comments, and readReceipts Firestore queries with classroomId and guarding owner-only receipt counts.",
+                                        "Updated QR codes and shared invite links to https://sc-leyman.web.app/j/{KEY} (plus App Link intent filters) so external QR scans open the live web join page instead of unresolved hosts.",
+                                        "Added Classroom Roster inspection (getClassroomRoster) in the Web Admin Console and mobile classroom settings so admins and owners can see enrolled students, emails, and roles.",
+                                        "Upgraded Ink \u0026 Citrus page transitions, back-navigation glide, tactile button/card feedback, and staggered list entrances."
+                                    ]
+                    },
                     {
                         "version":  "1.0.11",
                         "buildNumber":  12,

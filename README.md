@@ -2,11 +2,17 @@
 
 Public binaries-only release channel for **SC-Leyman** (*Student Coursework, Leyman*). Source code remains private in `KHILVANSH/sc-leyman`.
 
-## Latest Release: v1.0.11 — Cloudflare Worker API Backend & Clean Error Reporting
-- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.11/sc-leyman-v1.0.11.apk
-- **SHA-256:** `048dbc4fa81c6bfc4b0091556470e378073f13cba1fb044554868d3ef628b8f4`
+## Latest Release: v1.0.12 — Coursework Viewer Fix, Web Join QR, Admin Roster & Smoother Motion
+- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.12/sc-leyman-v1.0.12.apk
+- **SHA-256:** `960f37e494e60605ed9f3f3c39883f345080e79d70a3560db258ee4d26c768d6`
 
 ## Patch History
+
+### v1.0.12 — Coursework Viewer Fix, Web Join QR, Admin Roster & Smoother Motion
+- Fixed permission denied error when opening uploaded images and coursework by scoping materialVersions, comments, and readReceipts Firestore queries with classroomId and guarding owner-only receipt counts.
+- Updated QR codes and shared invite links to https://sc-leyman.web.app/j/{KEY} (plus App Link intent filters) so external QR scans open the live web join page instead of unresolved hosts.
+- Added Classroom Roster inspection (getClassroomRoster) in the Web Admin Console and mobile classroom settings so admins and owners can see enrolled students, emails, and roles.
+- Upgraded Ink & Citrus page transitions, back-navigation glide, tactile button/card feedback, and staggered list entrances.
 
 ### v1.0.11 — Cloudflare Worker API Backend & Clean Error Reporting
 - Added Cloudflare Worker API backend (sc-leyman-api) with native R2 file storage and Spark-compatible Firebase Service Account integration so classroom creation, key joins, and uploads work without Blaze billing.
