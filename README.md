@@ -2,11 +2,17 @@
 
 Public binaries-only release channel for **SC-Leyman** (*Student Coursework, Leyman*). Source code remains private in `KHILVANSH/sc-leyman`.
 
-## Latest Release: v1.0.13 — Dynamic Event Window, Live Metrics, Feedback & Co-Owner Controls
-- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.13/sc-leyman-v1.0.13.apk
-- **SHA-256:** `f920bb52a1ea6420f11e4e8f2f77587ab43b225daebbc81a7ef7b442f374c732`
+## Latest Release: v1.0.14 — Accurate Download Metrics, Web Auth Persistence & Mobile Navbar Fix
+- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.14/sc-leyman-v1.0.14.apk
+- **SHA-256:** `c7f79b3b377247bae3fa6f321348ad9c4208ac8eb70f8e675484be7f90375f61`
 
 ## Patch History
+
+### v1.0.14 — Accurate Download Metrics, Web Auth Persistence & Mobile Navbar Fix
+- Fixed inflated download metrics by separating in-app inline previews (viewCount) from explicit file downloads & offline pinning (downloadCount), and added an owner/admin Reset Counts button.
+- Prevented the Android soft keyboard from popping up automatically on the mobile home page unless the classroom key input is tapped.
+- Fixed web login persistence across page reloads by awaiting authStateReady() before anonymous session fallback.
+- Fixed mobile website navbar layout collisions by collapsing primary links into a responsive menu and bounding the top-left Event Window pill width.
 
 ### v1.0.13 — Dynamic Event Window, Live Metrics, Feedback & Co-Owner Controls
 - Added animated filled heart & citrus-primary saved ribbon feedback with live like counts across Mobile Reader and Web Classroom views.

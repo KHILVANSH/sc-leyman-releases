@@ -1,21 +1,34 @@
 {
-    "version":  "1.0.13",
-    "buildNumber":  14,
-    "tag":  "v1.0.13",
-    "title":  "Dynamic Event Window, Live Metrics, Feedback \u0026 Co-Owner Controls",
-    "publishedAt":  "2026-12-11T17:06:36Z",
+    "version":  "1.0.14",
+    "buildNumber":  15,
+    "tag":  "v1.0.14",
+    "title":  "Accurate Download Metrics, Web Auth Persistence \u0026 Mobile Navbar Fix",
+    "publishedAt":  "2026-12-11T18:00:23Z",
     "minRequiredVersion":  "1.0.0",
-    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.13/sc-leyman-v1.0.13.apk",
-    "sha256":  "f920bb52a1ea6420f11e4e8f2f77587ab43b225daebbc81a7ef7b442f374c732",
-    "releaseNotes":  "• Added animated filled heart \u0026 citrus-primary saved ribbon feedback with live like counts across Mobile Reader and Web Classroom views.\n• Fixed live classroom metrics (Views, Downloads, Likes, Bookmarks, Comments, and Open Reports) via server-verified recordEngagement and getClassroomAnalytics recalculation.\n• Added direct email Co-Owner \u0026 student invites (addClassroomMemberByEmail), role promotions, and removal in Classroom Settings and the Web Admin Roster.\n• Added classroom Moderation \u0026 Reports feeds plus an Activity \u0026 Notifications inbox bell drawer.\n• Replaced the static top-left SC-Leyman header with an Apple-style expandable Event \u0026 Update Window supporting live countdowns and counters restricted strictly to the Owner and owner-approved Admins.",
+    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.14/sc-leyman-v1.0.14.apk",
+    "sha256":  "c7f79b3b377247bae3fa6f321348ad9c4208ac8eb70f8e675484be7f90375f61",
+    "releaseNotes":  "• Fixed inflated download metrics by separating in-app inline previews (viewCount) from explicit file downloads \u0026 offline pinning (downloadCount), and added an owner/admin Reset Counts button.\n• Prevented the Android soft keyboard from popping up automatically on the mobile home page unless the classroom key input is tapped.\n• Fixed web login persistence across page reloads by awaiting authStateReady() before anonymous session fallback.\n• Fixed mobile website navbar layout collisions by collapsing primary links into a responsive menu and bounding the top-left Event Window pill width.",
     "changes":  [
-                    "Added animated filled heart \u0026 citrus-primary saved ribbon feedback with live like counts across Mobile Reader and Web Classroom views.",
-                    "Fixed live classroom metrics (Views, Downloads, Likes, Bookmarks, Comments, and Open Reports) via server-verified recordEngagement and getClassroomAnalytics recalculation.",
-                    "Added direct email Co-Owner \u0026 student invites (addClassroomMemberByEmail), role promotions, and removal in Classroom Settings and the Web Admin Roster.",
-                    "Added classroom Moderation \u0026 Reports feeds plus an Activity \u0026 Notifications inbox bell drawer.",
-                    "Replaced the static top-left SC-Leyman header with an Apple-style expandable Event \u0026 Update Window supporting live countdowns and counters restricted strictly to the Owner and owner-approved Admins."
+                    "Fixed inflated download metrics by separating in-app inline previews (viewCount) from explicit file downloads \u0026 offline pinning (downloadCount), and added an owner/admin Reset Counts button.",
+                    "Prevented the Android soft keyboard from popping up automatically on the mobile home page unless the classroom key input is tapped.",
+                    "Fixed web login persistence across page reloads by awaiting authStateReady() before anonymous session fallback.",
+                    "Fixed mobile website navbar layout collisions by collapsing primary links into a responsive menu and bounding the top-left Event Window pill width."
                 ],
     "history":  [
+                    {
+                        "version":  "1.0.14",
+                        "buildNumber":  15,
+                        "tag":  "v1.0.14",
+                        "title":  "Accurate Download Metrics, Web Auth Persistence \u0026 Mobile Navbar Fix",
+                        "publishedAt":  "2026-12-11T23:30:00Z",
+                        "minRequiredVersion":  "1.0.0",
+                        "changes":  [
+                                        "Fixed inflated download metrics by separating in-app inline previews (viewCount) from explicit file downloads \u0026 offline pinning (downloadCount), and added an owner/admin Reset Counts button.",
+                                        "Prevented the Android soft keyboard from popping up automatically on the mobile home page unless the classroom key input is tapped.",
+                                        "Fixed web login persistence across page reloads by awaiting authStateReady() before anonymous session fallback.",
+                                        "Fixed mobile website navbar layout collisions by collapsing primary links into a responsive menu and bounding the top-left Event Window pill width."
+                                    ]
+                    },
                     {
                         "version":  "1.0.13",
                         "buildNumber":  14,
