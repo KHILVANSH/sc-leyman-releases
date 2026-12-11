@@ -1,20 +1,32 @@
 {
-    "version":  "1.0.9",
-    "buildNumber":  10,
-    "tag":  "v1.0.9",
-    "title":  "Crashlytics Registrar R8 Fix, Resumable Updater \u0026 Keep Display On",
-    "publishedAt":  "2026-12-11T14:20:52Z",
+    "version":  "1.0.10",
+    "buildNumber":  11,
+    "tag":  "v1.0.10",
+    "title":  "Streamlined Classroom Creation \u0026 Inside-Room Subjects",
+    "publishedAt":  "2026-12-11T14:42:17Z",
     "minRequiredVersion":  "1.0.0",
-    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.9/sc-leyman-v1.0.9.apk",
-    "sha256":  "cb18687afa48ff5ac42875ccf0b83b02b883a1c63cdc0b948a85907039c6156f",
-    "releaseNotes":  "• Preserved all Firebase ComponentRegistrar constructors and Firebase SDK components under R8 release shrinking so Google \u0026 email sign-in connect cleanly.\n• Upgraded the in-app APK updater with HTTP Range resumption across socket drops, 30s chunk timeouts, clean error messages, and automatic APK cleanup.\n• Fixed notification tap deep-link routing (scley://update) to open without Page Not Found flashes.\n• Added Keep Display On toggles in the download sheet and Settings to prevent screen sleep interruptions during updates or study sessions.",
+    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.10/sc-leyman-v1.0.10.apk",
+    "sha256":  "8c3d2298beb87bb15fe713ada9b1cf242124b05730cd359b766eeeb62b5f8bea",
+    "releaseNotes":  "• Removed subject and unit fields from classroom creation so creating a room needs only its name and optional description.\n• Added in-classroom Subjects management and filtering (mobile \u0026 Web PWA) so owners and students organize and browse multiple subjects and their coursework files inside a classroom.\n• Removed forced Unit 1 defaults during upload and updated search and deadlines to index per-material subjects.",
     "changes":  [
-                    "Preserved all Firebase ComponentRegistrar constructors and Firebase SDK components under R8 release shrinking so Google \u0026 email sign-in connect cleanly.",
-                    "Upgraded the in-app APK updater with HTTP Range resumption across socket drops, 30s chunk timeouts, clean error messages, and automatic APK cleanup.",
-                    "Fixed notification tap deep-link routing (scley://update) to open without Page Not Found flashes.",
-                    "Added Keep Display On toggles in the download sheet and Settings to prevent screen sleep interruptions during updates or study sessions."
+                    "Removed subject and unit fields from classroom creation so creating a room needs only its name and optional description.",
+                    "Added in-classroom Subjects management and filtering (mobile \u0026 Web PWA) so owners and students organize and browse multiple subjects and their coursework files inside a classroom.",
+                    "Removed forced Unit 1 defaults during upload and updated search and deadlines to index per-material subjects."
                 ],
     "history":  [
+                    {
+                        "version":  "1.0.10",
+                        "buildNumber":  11,
+                        "tag":  "v1.0.10",
+                        "title":  "Streamlined Classroom Creation \u0026 Inside-Room Subjects",
+                        "publishedAt":  "2026-12-11T14:40:00Z",
+                        "minRequiredVersion":  "1.0.0",
+                        "changes":  [
+                                        "Removed subject and unit fields from classroom creation so creating a room needs only its name and optional description.",
+                                        "Added in-classroom Subjects management and filtering (mobile \u0026 Web PWA) so owners and students organize and browse multiple subjects and their coursework files inside a classroom.",
+                                        "Removed forced Unit 1 defaults during upload and updated search and deadlines to index per-material subjects."
+                                    ]
+                    },
                     {
                         "version":  "1.0.9",
                         "buildNumber":  10,

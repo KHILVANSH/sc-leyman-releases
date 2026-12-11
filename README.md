@@ -2,11 +2,16 @@
 
 Public binaries-only release channel for **SC-Leyman** (*Student Coursework, Leyman*). Source code remains private in `KHILVANSH/sc-leyman`.
 
-## Latest Release: v1.0.9 — Crashlytics Registrar R8 Fix, Resumable Updater & Keep Display On
-- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.9/sc-leyman-v1.0.9.apk
-- **SHA-256:** `cb18687afa48ff5ac42875ccf0b83b02b883a1c63cdc0b948a85907039c6156f`
+## Latest Release: v1.0.10 — Streamlined Classroom Creation & Inside-Room Subjects
+- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.10/sc-leyman-v1.0.10.apk
+- **SHA-256:** `8c3d2298beb87bb15fe713ada9b1cf242124b05730cd359b766eeeb62b5f8bea`
 
 ## Patch History
+
+### v1.0.10 — Streamlined Classroom Creation & Inside-Room Subjects
+- Removed subject and unit fields from classroom creation so creating a room needs only its name and optional description.
+- Added in-classroom Subjects management and filtering (mobile & Web PWA) so owners and students organize and browse multiple subjects and their coursework files inside a classroom.
+- Removed forced Unit 1 defaults during upload and updated search and deadlines to index per-material subjects.
 
 ### v1.0.9 — Crashlytics Registrar R8 Fix, Resumable Updater & Keep Display On
 - Preserved all Firebase ComponentRegistrar constructors and Firebase SDK components under R8 release shrinking so Google & email sign-in connect cleanly.
