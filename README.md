@@ -2,11 +2,17 @@
 
 Public binaries-only release channel for **SC-Leyman** (*Student Coursework, Leyman*). Source code remains private in `KHILVANSH/sc-leyman`.
 
-## Latest Release: v1.0.15 — Splash Reveal, Grid Blur-In Skeletons, Saved Hub, QR Invite Cards & About
-- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.15/sc-leyman-v1.0.15.apk
-- **SHA-256:** `16c9ac8230fd9cbecfbdabadbcb2ed68299f281e6ab7696b6cf6edaa9dcaad6a`
+## Latest Release: v1.0.16 — Material Preview Cards, Office Formats & Smooth Optical Motion
+- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.16/sc-leyman-v1.0.16.apk
+- **SHA-256:** `a4f249bc5e2d02d5ebd36c4aa45153e28752622b1f22070ded1e488b6a84e83d`
 
 ## Patch History
+
+### v1.0.16 — Material Preview Cards, Office Formats & Smooth Optical Motion
+- Added first-page PDF thumbnail generation on upload and crisp image/document preview cards with Grid Blur-In loading skeletons across Mobile and Web.
+- Added full support for PPT/PPTX, DOC/DOCX, XLS/XLSX, RTF, TXT, MD, CSV, and GIF coursework formats alongside inline PDF/image readers and Web file uploads.
+- Removed all 120 Hz device marketing claims across onboarding and UI surfaces.
+- Upgraded page and element motion with subtle optical blur-settle route transitions, Hero thumbnail reveals, tactile press scaling, and staggered card entrances.
 
 ### v1.0.15 — Splash Reveal, Grid Blur-In Skeletons, Saved Hub, QR Invite Cards & About
 - Added native Android obsidian launch styling plus an editorial Ink & Citrus SplashScreen reveal with deep-link bypass.

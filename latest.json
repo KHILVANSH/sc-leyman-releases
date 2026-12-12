@@ -1,21 +1,34 @@
 {
-    "version":  "1.0.15",
-    "buildNumber":  16,
-    "tag":  "v1.0.15",
-    "title":  "Splash Reveal, Grid Blur-In Skeletons, Saved Hub, QR Invite Cards \u0026 About",
-    "publishedAt":  "2026-12-12T06:29:25Z",
+    "version":  "1.0.16",
+    "buildNumber":  17,
+    "tag":  "v1.0.16",
+    "title":  "Material Preview Cards, Office Formats \u0026 Smooth Optical Motion",
+    "publishedAt":  "2026-12-12T08:10:21Z",
     "minRequiredVersion":  "1.0.0",
-    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.15/sc-leyman-v1.0.15.apk",
-    "sha256":  "16c9ac8230fd9cbecfbdabadbcb2ed68299f281e6ab7696b6cf6edaa9dcaad6a",
-    "releaseNotes":  "• Added native Android obsidian launch styling plus an editorial Ink \u0026 Citrus SplashScreen reveal with deep-link bypass.\n• Upgraded skeleton loaders on mobile (SkeletonCardLoader) and web (SkeletonCard) with architectural Grid Blur-In animations.\n• Added SavedCourseworkScreen (/saved) on mobile and hydrated bookmarked coursework cards on web /library.\n• Upgraded classroom invite sharing on mobile and web with high-DPI PNG QR Invite Cards embedded alongside direct https://sc-leyman.web.app/j/{KEY} links.\n• Enhanced page transitions (Settings/Modal parallax scrim \u0026 horizontal drilldown) and added an About SC-Leyman section inside Settings.",
+    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.16/sc-leyman-v1.0.16.apk",
+    "sha256":  "a4f249bc5e2d02d5ebd36c4aa45153e28752622b1f22070ded1e488b6a84e83d",
+    "releaseNotes":  "• Added first-page PDF thumbnail generation on upload and crisp image/document preview cards with Grid Blur-In loading skeletons across Mobile and Web.\n• Added full support for PPT/PPTX, DOC/DOCX, XLS/XLSX, RTF, TXT, MD, CSV, and GIF coursework formats alongside inline PDF/image readers and Web file uploads.\n• Removed all 120 Hz device marketing claims across onboarding and UI surfaces.\n• Upgraded page and element motion with subtle optical blur-settle route transitions, Hero thumbnail reveals, tactile press scaling, and staggered card entrances.",
     "changes":  [
-                    "Added native Android obsidian launch styling plus an editorial Ink \u0026 Citrus SplashScreen reveal with deep-link bypass.",
-                    "Upgraded skeleton loaders on mobile (SkeletonCardLoader) and web (SkeletonCard) with architectural Grid Blur-In animations.",
-                    "Added SavedCourseworkScreen (/saved) on mobile and hydrated bookmarked coursework cards on web /library.",
-                    "Upgraded classroom invite sharing on mobile and web with high-DPI PNG QR Invite Cards embedded alongside direct https://sc-leyman.web.app/j/{KEY} links.",
-                    "Enhanced page transitions (Settings/Modal parallax scrim \u0026 horizontal drilldown) and added an About SC-Leyman section inside Settings."
+                    "Added first-page PDF thumbnail generation on upload and crisp image/document preview cards with Grid Blur-In loading skeletons across Mobile and Web.",
+                    "Added full support for PPT/PPTX, DOC/DOCX, XLS/XLSX, RTF, TXT, MD, CSV, and GIF coursework formats alongside inline PDF/image readers and Web file uploads.",
+                    "Removed all 120 Hz device marketing claims across onboarding and UI surfaces.",
+                    "Upgraded page and element motion with subtle optical blur-settle route transitions, Hero thumbnail reveals, tactile press scaling, and staggered card entrances."
                 ],
     "history":  [
+                    {
+                        "version":  "1.0.16",
+                        "buildNumber":  17,
+                        "tag":  "v1.0.16",
+                        "title":  "Material Preview Cards, Office Formats \u0026 Smooth Optical Motion",
+                        "publishedAt":  "2026-12-12T14:30:00Z",
+                        "minRequiredVersion":  "1.0.0",
+                        "changes":  [
+                                        "Added first-page PDF thumbnail generation on upload and crisp image/document preview cards with Grid Blur-In loading skeletons across Mobile and Web.",
+                                        "Added full support for PPT/PPTX, DOC/DOCX, XLS/XLSX, RTF, TXT, MD, CSV, and GIF coursework formats alongside inline PDF/image readers and Web file uploads.",
+                                        "Removed all 120 Hz device marketing claims across onboarding and UI surfaces.",
+                                        "Upgraded page and element motion with subtle optical blur-settle route transitions, Hero thumbnail reveals, tactile press scaling, and staggered card entrances."
+                                    ]
+                    },
                     {
                         "version":  "1.0.15",
                         "buildNumber":  16,
