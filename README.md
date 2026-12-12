@@ -2,11 +2,18 @@
 
 Public binaries-only release channel for **SC-Leyman** (*Student Coursework, Leyman*). Source code remains private in `KHILVANSH/sc-leyman`.
 
-## Latest Release: v1.0.14 — Accurate Download Metrics, Web Auth Persistence & Mobile Navbar Fix
-- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.14/sc-leyman-v1.0.14.apk
-- **SHA-256:** `c7f79b3b377247bae3fa6f321348ad9c4208ac8eb70f8e675484be7f90375f61`
+## Latest Release: v1.0.15 — Splash Reveal, Grid Blur-In Skeletons, Saved Hub, QR Invite Cards & About
+- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.15/sc-leyman-v1.0.15.apk
+- **SHA-256:** `16c9ac8230fd9cbecfbdabadbcb2ed68299f281e6ab7696b6cf6edaa9dcaad6a`
 
 ## Patch History
+
+### v1.0.15 — Splash Reveal, Grid Blur-In Skeletons, Saved Hub, QR Invite Cards & About
+- Added native Android obsidian launch styling plus an editorial Ink & Citrus SplashScreen reveal with deep-link bypass.
+- Upgraded skeleton loaders on mobile (SkeletonCardLoader) and web (SkeletonCard) with architectural Grid Blur-In animations.
+- Added SavedCourseworkScreen (/saved) on mobile and hydrated bookmarked coursework cards on web /library.
+- Upgraded classroom invite sharing on mobile and web with high-DPI PNG QR Invite Cards embedded alongside direct https://sc-leyman.web.app/j/{KEY} links.
+- Enhanced page transitions (Settings/Modal parallax scrim & horizontal drilldown) and added an About SC-Leyman section inside Settings.
 
 ### v1.0.14 — Accurate Download Metrics, Web Auth Persistence & Mobile Navbar Fix
 - Fixed inflated download metrics by separating in-app inline previews (viewCount) from explicit file downloads & offline pinning (downloadCount), and added an owner/admin Reset Counts button.

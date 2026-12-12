@@ -1,20 +1,36 @@
 {
-    "version":  "1.0.14",
-    "buildNumber":  15,
-    "tag":  "v1.0.14",
-    "title":  "Accurate Download Metrics, Web Auth Persistence \u0026 Mobile Navbar Fix",
-    "publishedAt":  "2026-12-11T18:00:23Z",
+    "version":  "1.0.15",
+    "buildNumber":  16,
+    "tag":  "v1.0.15",
+    "title":  "Splash Reveal, Grid Blur-In Skeletons, Saved Hub, QR Invite Cards \u0026 About",
+    "publishedAt":  "2026-12-12T06:29:25Z",
     "minRequiredVersion":  "1.0.0",
-    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.14/sc-leyman-v1.0.14.apk",
-    "sha256":  "c7f79b3b377247bae3fa6f321348ad9c4208ac8eb70f8e675484be7f90375f61",
-    "releaseNotes":  "• Fixed inflated download metrics by separating in-app inline previews (viewCount) from explicit file downloads \u0026 offline pinning (downloadCount), and added an owner/admin Reset Counts button.\n• Prevented the Android soft keyboard from popping up automatically on the mobile home page unless the classroom key input is tapped.\n• Fixed web login persistence across page reloads by awaiting authStateReady() before anonymous session fallback.\n• Fixed mobile website navbar layout collisions by collapsing primary links into a responsive menu and bounding the top-left Event Window pill width.",
+    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.15/sc-leyman-v1.0.15.apk",
+    "sha256":  "16c9ac8230fd9cbecfbdabadbcb2ed68299f281e6ab7696b6cf6edaa9dcaad6a",
+    "releaseNotes":  "• Added native Android obsidian launch styling plus an editorial Ink \u0026 Citrus SplashScreen reveal with deep-link bypass.\n• Upgraded skeleton loaders on mobile (SkeletonCardLoader) and web (SkeletonCard) with architectural Grid Blur-In animations.\n• Added SavedCourseworkScreen (/saved) on mobile and hydrated bookmarked coursework cards on web /library.\n• Upgraded classroom invite sharing on mobile and web with high-DPI PNG QR Invite Cards embedded alongside direct https://sc-leyman.web.app/j/{KEY} links.\n• Enhanced page transitions (Settings/Modal parallax scrim \u0026 horizontal drilldown) and added an About SC-Leyman section inside Settings.",
     "changes":  [
-                    "Fixed inflated download metrics by separating in-app inline previews (viewCount) from explicit file downloads \u0026 offline pinning (downloadCount), and added an owner/admin Reset Counts button.",
-                    "Prevented the Android soft keyboard from popping up automatically on the mobile home page unless the classroom key input is tapped.",
-                    "Fixed web login persistence across page reloads by awaiting authStateReady() before anonymous session fallback.",
-                    "Fixed mobile website navbar layout collisions by collapsing primary links into a responsive menu and bounding the top-left Event Window pill width."
+                    "Added native Android obsidian launch styling plus an editorial Ink \u0026 Citrus SplashScreen reveal with deep-link bypass.",
+                    "Upgraded skeleton loaders on mobile (SkeletonCardLoader) and web (SkeletonCard) with architectural Grid Blur-In animations.",
+                    "Added SavedCourseworkScreen (/saved) on mobile and hydrated bookmarked coursework cards on web /library.",
+                    "Upgraded classroom invite sharing on mobile and web with high-DPI PNG QR Invite Cards embedded alongside direct https://sc-leyman.web.app/j/{KEY} links.",
+                    "Enhanced page transitions (Settings/Modal parallax scrim \u0026 horizontal drilldown) and added an About SC-Leyman section inside Settings."
                 ],
     "history":  [
+                    {
+                        "version":  "1.0.15",
+                        "buildNumber":  16,
+                        "tag":  "v1.0.15",
+                        "title":  "Splash Reveal, Grid Blur-In Skeletons, Saved Hub, QR Invite Cards \u0026 About",
+                        "publishedAt":  "2026-12-12T12:00:00Z",
+                        "minRequiredVersion":  "1.0.0",
+                        "changes":  [
+                                        "Added native Android obsidian launch styling plus an editorial Ink \u0026 Citrus SplashScreen reveal with deep-link bypass.",
+                                        "Upgraded skeleton loaders on mobile (SkeletonCardLoader) and web (SkeletonCard) with architectural Grid Blur-In animations.",
+                                        "Added SavedCourseworkScreen (/saved) on mobile and hydrated bookmarked coursework cards on web /library.",
+                                        "Upgraded classroom invite sharing on mobile and web with high-DPI PNG QR Invite Cards embedded alongside direct https://sc-leyman.web.app/j/{KEY} links.",
+                                        "Enhanced page transitions (Settings/Modal parallax scrim \u0026 horizontal drilldown) and added an About SC-Leyman section inside Settings."
+                                    ]
+                    },
                     {
                         "version":  "1.0.14",
                         "buildNumber":  15,
