@@ -2,11 +2,19 @@
 
 Public binaries-only release channel for **SC-Leyman** (*Student Coursework, Leyman*). Source code remains private in `KHILVANSH/sc-leyman`.
 
-## Latest Release: v1.0.16 — Material Preview Cards, Office Formats & Smooth Optical Motion
-- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.16/sc-leyman-v1.0.16.apk
-- **SHA-256:** `a4f249bc5e2d02d5ebd36c4aa45153e28752622b1f22070ded1e488b6a84e83d`
+## Latest Release: v1.0.17 — Inline Full Previews, Instant Notifications, Sounds & Owner R2 Telemetry
+- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.17/sc-leyman-v1.0.17.apk
+- **SHA-256:** `52fa29b2f32f5a5d64d63f85c349ae8f288c404a375c2ff1b81b47212323ea89`
 
 ## Patch History
+
+### v1.0.17 — Inline Full Previews, Instant Notifications, Sounds & Owner R2 Telemetry
+- Upgraded coursework cards on Mobile and Web with full-width uncropped inline image and PDF Page-1 previews plus an interactive Quick Peek zoom viewer.
+- Fixed expired thumbnail links and Photon fallback handling, with automatic batch signing across classrooms.
+- Redesigned SplashScreen reveal and live bulletin button/viewer with Grid Blur-In skeleton loaders before updates resolve.
+- Fixed real-time push notifications and inbox streams for announcements, deadlines, materials, and global updates across signed-in and anonymous devices.
+- Smoothed forward and back page transitions with pure GPU parallax glides and added subtle micro-sounds and haptics (configurable in Settings).
+- Added Owner-exclusive Cloudflare R2 bucket storage and pay-as-you-go free-tier remaining telemetry.
 
 ### v1.0.16 — Material Preview Cards, Office Formats & Smooth Optical Motion
 - Added first-page PDF thumbnail generation on upload and crisp image/document preview cards with Grid Blur-In loading skeletons across Mobile and Web.

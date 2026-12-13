@@ -1,20 +1,38 @@
 {
-    "version":  "1.0.16",
-    "buildNumber":  17,
-    "tag":  "v1.0.16",
-    "title":  "Material Preview Cards, Office Formats \u0026 Smooth Optical Motion",
-    "publishedAt":  "2026-12-12T08:10:21Z",
+    "version":  "1.0.17",
+    "buildNumber":  18,
+    "tag":  "v1.0.17",
+    "title":  "Inline Full Previews, Instant Notifications, Sounds \u0026 Owner R2 Telemetry",
+    "publishedAt":  "2026-12-13T10:39:56Z",
     "minRequiredVersion":  "1.0.0",
-    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.16/sc-leyman-v1.0.16.apk",
-    "sha256":  "a4f249bc5e2d02d5ebd36c4aa45153e28752622b1f22070ded1e488b6a84e83d",
-    "releaseNotes":  "• Added first-page PDF thumbnail generation on upload and crisp image/document preview cards with Grid Blur-In loading skeletons across Mobile and Web.\n• Added full support for PPT/PPTX, DOC/DOCX, XLS/XLSX, RTF, TXT, MD, CSV, and GIF coursework formats alongside inline PDF/image readers and Web file uploads.\n• Removed all 120 Hz device marketing claims across onboarding and UI surfaces.\n• Upgraded page and element motion with subtle optical blur-settle route transitions, Hero thumbnail reveals, tactile press scaling, and staggered card entrances.",
+    "downloadUrl":  "https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.17/sc-leyman-v1.0.17.apk",
+    "sha256":  "52fa29b2f32f5a5d64d63f85c349ae8f288c404a375c2ff1b81b47212323ea89",
+    "releaseNotes":  "• Upgraded coursework cards on Mobile and Web with full-width uncropped inline image and PDF Page-1 previews plus an interactive Quick Peek zoom viewer.\n• Fixed expired thumbnail links and Photon fallback handling, with automatic batch signing across classrooms.\n• Redesigned SplashScreen reveal and live bulletin button/viewer with Grid Blur-In skeleton loaders before updates resolve.\n• Fixed real-time push notifications and inbox streams for announcements, deadlines, materials, and global updates across signed-in and anonymous devices.\n• Smoothed forward and back page transitions with pure GPU parallax glides and added subtle micro-sounds and haptics (configurable in Settings).\n• Added Owner-exclusive Cloudflare R2 bucket storage and pay-as-you-go free-tier remaining telemetry.",
     "changes":  [
-                    "Added first-page PDF thumbnail generation on upload and crisp image/document preview cards with Grid Blur-In loading skeletons across Mobile and Web.",
-                    "Added full support for PPT/PPTX, DOC/DOCX, XLS/XLSX, RTF, TXT, MD, CSV, and GIF coursework formats alongside inline PDF/image readers and Web file uploads.",
-                    "Removed all 120 Hz device marketing claims across onboarding and UI surfaces.",
-                    "Upgraded page and element motion with subtle optical blur-settle route transitions, Hero thumbnail reveals, tactile press scaling, and staggered card entrances."
+                    "Upgraded coursework cards on Mobile and Web with full-width uncropped inline image and PDF Page-1 previews plus an interactive Quick Peek zoom viewer.",
+                    "Fixed expired thumbnail links and Photon fallback handling, with automatic batch signing across classrooms.",
+                    "Redesigned SplashScreen reveal and live bulletin button/viewer with Grid Blur-In skeleton loaders before updates resolve.",
+                    "Fixed real-time push notifications and inbox streams for announcements, deadlines, materials, and global updates across signed-in and anonymous devices.",
+                    "Smoothed forward and back page transitions with pure GPU parallax glides and added subtle micro-sounds and haptics (configurable in Settings).",
+                    "Added Owner-exclusive Cloudflare R2 bucket storage and pay-as-you-go free-tier remaining telemetry."
                 ],
     "history":  [
+                    {
+                        "version":  "1.0.17",
+                        "buildNumber":  18,
+                        "tag":  "v1.0.17",
+                        "title":  "Inline Full Previews, Instant Notifications, Sounds \u0026 Owner R2 Telemetry",
+                        "publishedAt":  "2026-12-13T16:00:00Z",
+                        "minRequiredVersion":  "1.0.0",
+                        "changes":  [
+                                        "Upgraded coursework cards on Mobile and Web with full-width uncropped inline image and PDF Page-1 previews plus an interactive Quick Peek zoom viewer.",
+                                        "Fixed expired thumbnail links and Photon fallback handling, with automatic batch signing across classrooms.",
+                                        "Redesigned SplashScreen reveal and live bulletin button/viewer with Grid Blur-In skeleton loaders before updates resolve.",
+                                        "Fixed real-time push notifications and inbox streams for announcements, deadlines, materials, and global updates across signed-in and anonymous devices.",
+                                        "Smoothed forward and back page transitions with pure GPU parallax glides and added subtle micro-sounds and haptics (configurable in Settings).",
+                                        "Added Owner-exclusive Cloudflare R2 bucket storage and pay-as-you-go free-tier remaining telemetry."
+                                    ]
+                    },
                     {
                         "version":  "1.0.16",
                         "buildNumber":  17,
