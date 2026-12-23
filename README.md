@@ -2,11 +2,17 @@
 
 Public binaries-only release channel for **SC-Leyman** (*Student Coursework, Leyman*). Source code remains private in `KHILVANSH/sc-leyman`.
 
-## Latest Release: v1.0.18 — Instant Startup, Theme Presets, Cleanup Recovery & Minimal Splash
-- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.18/sc-leyman-v1.0.18.apk
-- **SHA-256:** `91c970387ed0d6333d79c68f5c121e33df8f43228dd0ca6b9e1f8c58bc875911`
+## Latest Release: v1.0.19 — Subject Trash Recovery, Notification Loaders, Native Haptics & Confirmations
+- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.19/sc-leyman-v1.0.19.apk
+- **SHA-256:** `b55f3b61c7fea31eac173217a5a881fc69c2e30fbd0c3e7c559fd361ddfa3d94`
 
 ## Patch History
+
+### v1.0.19 — Subject Trash Recovery, Notification Loaders, Native Haptics & Confirmations
+- Added accidental removal protection for subjects in Classroom Settings: removing a subject moves it into a recoverable Deleted Subjects trash bin where editors can restore subjects or permanently delete them.
+- Added optimistic selection, inline background progress bars, and save/error feedback to notification preference buttons in Settings so changes feel responsive instead of stalled.
+- Upgraded Android tactile feedback to native VibrationEffect waveforms (tick, click, double-pulse success, warning, heavy delete thump, and triple-buzz error) alongside matching micro-sound cues.
+- Added clear warning confirmation dialogs for irreversible and high-impact actions across Mobile and Web Admin (delete classroom, delete material, rotate key, transfer ownership, remove member, demote co-owner, reset counters, clear offline cache, empty subject trash, and admin revocations).
 
 ### v1.0.18 — Instant Startup, Theme Presets, Cleanup Recovery & Minimal Splash
 - Fixed cold-start hangs by moving Firebase App Check, Analytics, Remote Config, shader warm-up, and notification permission prompts off the pre-first-frame startup path.
