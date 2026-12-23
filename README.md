@@ -2,11 +2,19 @@
 
 Public binaries-only release channel for **SC-Leyman** (*Student Coursework, Leyman*). Source code remains private in `KHILVANSH/sc-leyman`.
 
-## Latest Release: v1.0.17 — Inline Full Previews, Instant Notifications, Sounds & Owner R2 Telemetry
-- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.17/sc-leyman-v1.0.17.apk
-- **SHA-256:** `52fa29b2f32f5a5d64d63f85c349ae8f288c404a375c2ff1b81b47212323ea89`
+## Latest Release: v1.0.18 — Instant Startup, Theme Presets, Cleanup Recovery & Minimal Splash
+- **Direct APK Download:** https://github.com/KHILVANSH/sc-leyman-releases/releases/download/v1.0.18/sc-leyman-v1.0.18.apk
+- **SHA-256:** `91c970387ed0d6333d79c68f5c121e33df8f43228dd0ca6b9e1f8c58bc875911`
 
 ## Patch History
+
+### v1.0.18 — Instant Startup, Theme Presets, Cleanup Recovery & Minimal Splash
+- Fixed cold-start hangs by moving Firebase App Check, Analytics, Remote Config, shader warm-up, and notification permission prompts off the pre-first-frame startup path.
+- Fixed ghost classrooms left behind after 72-hour inactivity cleanup: deleted rooms now show a clean unavailable state, prune automatically from Recent Classrooms and Web Library/Saved, and emit a final removal notification.
+- Replaced Instrument Serif display headings with Space Grotesk for crisp readability across Mobile and Web, and added clearer key entry guidance with format examples and a clear button.
+- Added 6 curated high-contrast theme presets (Obsidian Citrus, Paper Ink, Midnight Slate, Forest Chalk, Graphite Ember, Daylight Slate) in Mobile Settings and the Web header palette picker.
+- Redesigned the Mobile and Web splash screen into a clean, theme-matched layered ticket-stub monogram animation with a fail-safe completion timer.
+- Fixed false offline-mode banners on campus/restricted networks by switching connectivity probes to the SC-Leyman API and DNS fallback, and fixed singular/plural room counters.
 
 ### v1.0.17 — Inline Full Previews, Instant Notifications, Sounds & Owner R2 Telemetry
 - Upgraded coursework cards on Mobile and Web with full-width uncropped inline image and PDF Page-1 previews plus an interactive Quick Peek zoom viewer.
